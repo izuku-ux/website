@@ -1,0 +1,38 @@
+body{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: aqua;
+    background-image: url(./star\ gif.gif);
+}
+
+#btn{
+    border-radius: 20px;
+    background-color: black;
+    color: aqua;
+    height: 50px;
+    width: 80px;
+    border: 1px gray solid;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+#name{
+    height: 30px;
+    width: 300px;
+    border: 2px blue solid;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+#dis{
+    color: aqua;
+    text-align: center;
+    margin-left: 10%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#dis p{
+    margin-top: 10px;
+
+}
+
